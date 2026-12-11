@@ -1,19 +1,24 @@
 # Real Time Bus Tracker
-<h4>A journey to get free food</h4>
 
-<h2>To run this project: </h3>
-<li>Download the code</li>
-<li>run the index.html in your favorite web browser.</li>
-<li>move your mouse over the button "Stops between parents house and my house in Dallas"</li>
-<li>Enjoy the blue border that appears for a second before clicking the button</li>
-<li>Watch the red marker (represents the bus) go from stop to stop to my parents house and back to mine</li>
-<li>Take advantage of public transportation</li>
+A small map animation: a red marker "rides" a route between well-known public landmarks in downtown Dallas, TX (stop positions are approximate).
 
-<h2>Project Objective</h3>
-This projects was to learn how to use maps as well as customize them by scrubbing data from city bus records. During this project I adjusted the map styling to be "blueprint", changed the font and a few characteristics of the button. I have also changed the color of the marker to be "red".  
+**Live demo:** https://mjgaultney.github.io/Real-Time-Bus-Tracker/
 
-<h2>Future updates</h2>
-Future improvements would be to have the marker labled with bus details, and if you need to change busses the description would change at that stop. 
+## To run this project
+- Download the code (or open the live demo).
+- Open `index.html` in your favorite web browser.
+- Click the button and watch the red marker travel from stop to stop.
+- Click any blue stop marker to see its name.
 
-<h2>License</h2>
-This project is under the MIT License. See [this page]( https://github.com/mjgaultney/Real-Time-Bus-Tracker/blob/main/LICENSE) for more details.
+## Project objective
+Learn how to build and customize maps and animate a marker along a list of coordinates.
+
+## Tech
+- [MapLibre GL JS](https://maplibre.org/) for the map
+- [OpenFreeMap](https://openfreemap.org/) tiles (free, no API key needed)
+
+## Future updates
+Label the marker with bus details, and change the description when a transfer is needed at a stop.
+
+## License
+MIT License. See [LICENSE](LICENSE) for details.
